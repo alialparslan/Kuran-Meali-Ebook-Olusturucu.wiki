@@ -1,1 +1,1 @@
-.
+[Epub formatında meallerin listesi](https://github.com/alialparslan/Kuran-Meali-Ebook-Olusturucu/wiki/Kuran%C4%B1-Kerim-Ebook-%C4%B0ndir)
