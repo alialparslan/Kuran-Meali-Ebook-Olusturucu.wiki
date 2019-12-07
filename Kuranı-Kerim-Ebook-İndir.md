@@ -1,3 +1,6 @@
+[Farklı mealleri buradan indirebilirsiniz](https://ebook.kuran.biz/)
+
+----------
 [Süleymaniye Vakfı Meali](https://raw.githubusercontent.com/alialparslan/Kuran-Meali-Ebook-Olusturucu/master/EPUB/S%C3%BCleymaniye%20Meali.epub)
 
 [Abdulbaki Gölpınarlı Meali](https://raw.githubusercontent.com/alialparslan/Kuran-Meali-Ebook-Olusturucu/master/EPUB/Abdulbaki%20G%C3%B6lp%C4%B1narl%C4%B1%20Meali.epub)
